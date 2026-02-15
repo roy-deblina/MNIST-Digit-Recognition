@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project explores the classic MNIST Digit Recognizer problem from Kaggle.
+This project explores the classic MNIST Digit Recognizer problem from Kaggle(https://www.kaggle.com/competitions/digit-recognizer/data).
 
 The goal is to build machine learning models that accurately classify handwritten digits (0–9) while examining the trade-off between:
 
